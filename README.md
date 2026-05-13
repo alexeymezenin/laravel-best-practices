@@ -586,6 +586,8 @@ Trait [(PSR)](https://www.php-fig.org/bylaws/psr-naming-conventions/) | adjectiv
 Enum | singular | UserType | ~~UserTypes~~, ~~UserTypeEnum~~
 FormRequest | singular | UpdateUserRequest | ~~UpdateUserFormRequest~~, ~~UserFormRequest~~, ~~UserRequest~~
 Seeder | singular | UserSeeder | ~~UsersSeeder~~
+Repository | singular, PascalCase | UserRepository::getActive(); | ~~UsersRepository~~
+Service | PascalCase | TransactionsService::calculateComission($tx); WithdrawalCommissionCalculator::calculate($tx); | ~~Transactions~~, ~~WithdrawalCommissions~~
 
 [🔝 Back to contents](#contents)
 
